@@ -11,7 +11,7 @@ CB-Spider는 AWS S3 호환 Storage API를 제공하여 다양한 클라우드 �
 
 ## 📋 API 목록
 
-### 🗂️ Bucket 관리 (AWS S3 표준)
+### Bucket 관리 (AWS S3 표준)
 | 기능 | HTTP Method | Endpoint | Example |
 |------|-------------|----------|---------|
 | Bucket 목록 조회 | GET | `/spider/s3` | [📖](#bucket-목록-조회) |
@@ -125,7 +125,7 @@ curl -X PUT "http://localhost:1024/spider/s3/spider-bucket-112?ConnectionName=aw
 
 ### Bucket 정보 조회
 
-[↑ API 목록으로 돌아가기](#🗂️-bucket-관리-aws-s3-표준)
+[↑ API 목록으로 돌아가기](#-bucket-관리-aws-s3-표준)
 
 #### AWS S3 표준 방법
 ```bash
